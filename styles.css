@@ -1,11 +1,11 @@
 :root {
-  --green: #15566a;
-  --green-light: #4b8795;
-  --cream: #eaf5f4;
-  --paper: #fafdff;
-  --gold: #72bfbd;
-  --ink: #254653;
-  --line: rgba(21, 86, 106, 0.15);
+  --green: #b91f35;
+  --green-light: #d94a52;
+  --cream: #fff6e8;
+  --paper: #fffdf7;
+  --gold: #e9be67;
+  --ink: #572f32;
+  --line: rgba(185, 31, 53, 0.16);
 }
 
 * {
@@ -193,7 +193,7 @@ img {
   min-height: 660px;
   display: grid;
   grid-template-columns: 44% 56%;
-  background: #e1f1ef;
+  background: #fdf0e6;
   overflow: hidden;
 }
 
@@ -230,7 +230,7 @@ img {
 .hero-description {
   max-width: 440px;
   margin: 28px 0 38px;
-  color: #5a7980;
+  color: #725253;
   line-height: 2;
   font-size: 15px;
 }
@@ -277,7 +277,7 @@ img {
 .hero-visual {
   position: relative;
   min-height: 660px;
-  background: #91cbd0;
+  background: #eed6ae;
 }
 
 .arch {
@@ -294,7 +294,7 @@ img {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(140deg, transparent 55%, rgba(23, 59, 50, 0.25));
+  background: linear-gradient(140deg, transparent 55%, rgba(93, 34, 38, 0.22));
 }
 
 .arch img {
@@ -344,13 +344,139 @@ img {
   font-size: 13px;
 }
 
+.christmas-section {
+  position: relative;
+  min-height: 360px;
+  padding: 68px 7.5vw;
+  display: grid;
+  grid-template-columns: 1fr minmax(320px, 0.75fr);
+  align-items: center;
+  gap: 48px;
+  overflow: hidden;
+  background: #a93248;
+  color: #fffaf3;
+}
+
+.christmas-copy,
+.christmas-countdown {
+  position: relative;
+  z-index: 2;
+}
+
+.christmas-copy .eyebrow {
+  margin-bottom: 16px;
+  color: #ffd6dc;
+}
+
+.christmas-copy h2 {
+  margin: 0;
+  font-family: "Noto Serif TC", serif;
+  font-size: clamp(38px, 4vw, 56px);
+  line-height: 1.18;
+}
+
+.christmas-copy > p:not(.eyebrow) {
+  margin: 18px 0 28px;
+  color: #ffe9ed;
+  line-height: 1.8;
+}
+
+.christmas-button {
+  min-width: 150px;
+  background: #fffaf3;
+  color: #a93248;
+}
+
+.christmas-button:hover {
+  background: #f3c95e;
+  color: #572f32;
+  transform: translateY(-2px);
+}
+
+.christmas-countdown {
+  justify-self: end;
+  width: min(420px, 100%);
+  padding: 26px;
+  border: 1px solid rgba(255, 250, 243, 0.42);
+  background: rgba(105, 30, 45, 0.22);
+}
+
+.christmas-countdown > p {
+  margin: 0 0 16px;
+  font-size: 12px;
+  letter-spacing: 0.18em;
+}
+
+.countdown-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.countdown-grid div {
+  min-width: 72px;
+  min-height: 78px;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  border: 1px solid rgba(255, 250, 243, 0.3);
+}
+
+.countdown-grid strong {
+  font-family: "Noto Serif TC", serif;
+  font-size: 28px;
+  line-height: 1;
+}
+
+.countdown-grid span {
+  margin-top: 8px;
+  color: #ffd6dc;
+  font-size: 10px;
+}
+
+.christmas-decoration {
+  position: absolute;
+  right: 4%;
+  bottom: -18px;
+  width: 230px;
+  height: 230px;
+  opacity: 0.2;
+}
+
+.christmas-decoration .star {
+  position: absolute;
+  right: 22px;
+  top: 4px;
+  color: #fff4b8;
+  font-size: 64px;
+}
+
+.bauble {
+  position: absolute;
+  width: 86px;
+  height: 86px;
+  border-radius: 50%;
+  background: #d94a52;
+}
+
+.bauble-one {
+  right: 64px;
+  bottom: 18px;
+}
+
+.bauble-two {
+  right: 0;
+  bottom: 94px;
+  background: #f3c95e;
+}
+
 .marquee {
   height: 70px;
   display: flex;
   align-items: center;
   overflow: hidden;
-  background: #cdebed;
-  color: #15566a;
+  background: #fff1df;
+  color: #9f2638;
   border-bottom: 1px solid rgba(21, 86, 106, 0.10);
 }
 
@@ -367,7 +493,7 @@ img {
 }
 
 .marquee i {
-  color: #397d8a;
+  color: #d94a52;
   font-size: 9px;
   font-style: normal;
 }
@@ -504,8 +630,8 @@ img {
   min-height: 650px;
   display: grid;
   grid-template-columns: 52% 48%;
-  background: #b9dde1;
-  color: #15566a;
+  background: #efe1bd;
+  color: #623638;
 }
 
 .beans-image {
@@ -527,36 +653,36 @@ img {
 }
 
 .beans-copy .eyebrow {
-  color: #397d8a;
+  color: #c73d4d;
 }
 
 .beans-copy h2 {
-  color: #15566a;
+  color: #802734;
 }
 
 .beans-copy > p:not(.eyebrow) {
   max-width: 480px;
   margin: 26px 0 28px;
-  color: #50727a;
+  color: #725253;
   font-size: 14px;
   line-height: 2;
 }
 
 .bean-details {
   margin: 0 0 34px;
-  border-top: 1px solid rgba(21, 86, 106, 0.16);
+  border-top: 1px solid rgba(185, 31, 53, 0.14);
 }
 
 .bean-details div {
   display: grid;
   grid-template-columns: 90px 1fr;
   padding: 12px 0;
-  border-bottom: 1px solid rgba(21, 86, 106, 0.16);
+  border-bottom: 1px solid rgba(185, 31, 53, 0.14);
   font-size: 12px;
 }
 
 .bean-details dt {
-  color: #66858b;
+  color: #8a6666;
 }
 
 .bean-details dd {
@@ -764,6 +890,28 @@ footer {
 
   .hero-visual {
     min-height: 470px;
+  }
+
+  .christmas-section {
+    grid-template-columns: 1fr;
+    padding: 54px 24px;
+  }
+
+  .christmas-copy h2 {
+    font-size: 38px;
+  }
+
+  .christmas-countdown {
+    width: 100%;
+    margin-top: 38px;
+  }
+
+  .countdown-grid {
+    gap: 8px;
+  }
+
+  .countdown-grid div {
+    min-width: 0;
   }
 
   .arch {

@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#173b32" />
+    <title>綠序咖啡 — 每一杯都有節奏</title>
+    <meta
+      name="description"
+      content="綠序咖啡以季節性產地豆、手作烘焙與安靜的空間，為日常留下一段舒適節奏。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="綠序咖啡首頁">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="bean bean-left"></span>
+          <span class="bean bean-right"></span>
+        </span>
+        <span>
+          <strong>綠序</strong>
+          <small>COFFEE</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span>
+        <span class="sr-only">開啟選單</span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="主要導覽">
+        <a href="#story">品牌故事</a>
+        <a href="#menu">季節菜單</a>
+        <a href="#beans">咖啡豆</a>
+        <a href="#visit">門市資訊</a>
+      </nav>
+
+      <button class="cart-button" type="button" aria-label="購物車">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6.3 7h11.4l-1.2 7H7.5L6.3 7Z"></path>
+          <path d="M6.3 7 5.1 3H2.8M9 18.2a.8.8 0 1 0 0 1.6.8.8 0 0 0 0-1.6ZM16.2 18.2a.8.8 0 1 0 0 1.6.8.8 0 0 0 0-1.6Z"></path>
+        </svg>
+        <span class="cart-count">0</span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+
+          <p class="eyebrow">DAILY RITUAL / 2026 AUTUMN</p>
+          <h1>讓每一杯，<br />都有自己的節奏。</h1>
+          <p class="hero-description">
+            從產地到杯中，我們以季節的速度烘焙、萃取與分享，
+            在熟悉的風味裡，留下一點不慌不忙的空間。
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#menu">探索季節菜單</a>
+            <a class="text-link" href="#story">認識綠序 <span>↗</span></a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="arch">
+            <img
+              src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=88"
+              alt="綠序咖啡吧台上的手沖咖啡與咖啡豆"
+            />
+          </div>
+          <div class="origin-card">
+            <span class="origin-number">01</span>
+            <div>
+              <small>本季產地</small>
+              <strong>衣索比亞 · 古吉</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="story" class="marquee" aria-label="品牌理念">
+        <div class="marquee-track">
+          <span>小量烘焙</span><i>✦</i>
+          <span>產地直送</span><i>✦</i>
+          <span>當季風味</span><i>✦</i>
+          <span>友善飲食</span><i>✦</i>
+          <span aria-hidden="true">小量烘焙</span><i aria-hidden="true">✦</i>
+          <span aria-hidden="true">產地直送</span><i aria-hidden="true">✦</i>
+        </div>
+      </section>
+
+      <section id="menu" class="menu-section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">SEASONAL MENU</p>
+            <h2>秋日限定</h2>
+          </div>
+          <p>以溫潤果香與堅果餘韻，陪你度過轉換的季節。</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card featured">
+            <div class="product-image">
+              <span class="tag">店主推薦</span>
+              <img
+                src="https://images.unsplash.com/photo-1572449043416-55f4685c9bb7?auto=format&fit=crop&w=900&q=88"
+                alt="拿鐵咖啡"
+              />
+              <button class="add-button" type="button" data-name="蜂蜜桂圓拿鐵" aria-label="加入蜂蜜桂圓拿鐵">
+                <span>＋</span>
+              </button>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>蜂蜜桂圓拿鐵</h3>
+                <p>桂圓蜜・焦糖榛果・鮮奶</p>
+              </div>
+              <strong>NT$ 180</strong>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=88"
+                alt="冰美式咖啡"
+              />
+              <button class="add-button" type="button" data-name="柚香冷萃" aria-label="加入柚香冷萃">
+                <span>＋</span>
+              </button>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>柚香冷萃</h3>
+                <p>柚皮糖漬・可可尾韻・清爽</p>
+              </div>
+              <strong>NT$ 160</strong>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=900&q=88"
+                alt="手沖咖啡"
+              />
+              <button class="add-button" type="button" data-name="單品手沖" aria-label="加入單品手沖">
+                <span>＋</span>
+              </button>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>單品手沖</h3>
+                <p>每日產地豆・依季節調整烘焙度</p>
+              </div>
+              <strong>NT$ 220</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="beans" class="beans-section">
+        <div class="beans-image">
+          <img
+            src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=1000&q=88"
+            alt="咖啡豆特寫"
+          />
+        </div>
+        <div class="beans-copy">
+          <p class="eyebrow">FROM ORIGIN</p>
+          <h2>認識這顆<br />來自高地的果實。</h2>
+          <p>
+            古吉產區的咖啡豆生長於 1,800 公尺以上，
+            日夜溫差讓它帶有明亮花果香，也保留了乾淨甜感。
+          </p>
+          <dl class="bean-details">
+            <div><dt>產區</dt><dd>Gujji, Ethiopia</dd></div>
+            <div><dt>處理法</dt><dd>日曬 / Natural</dd></div>
+            <div><dt>風味</dt><dd>白桃・茉莉・紅茶</dd></div>
+          </dl>
+          <a class="button button-outline" href="#visit">查看烘焙豆</a>
+        </div>
+      </section>
+
+      <section id="visit" class="visit-section">
+        <div>
+          <p class="eyebrow">COME BY</p>
+          <h2>留一點時間，<br />坐下來喝杯咖啡。</h2>
+        </div>
+        <div class="visit-info">
+          <p>台北市大安區安和路二段 67 號</p>
+          <p>週一至週日　09:00–18:00</p>
+          <a class="text-link" href="https://maps.google.com" target="_blank" rel="noreferrer">
+            開啟地圖 <span>↗</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="bean bean-left"></span>
+          <span class="bean bean-right"></span>
+        </span>
+        <span><strong>綠序</strong><small>COFFEE</small></span>
+      </a>
+      <p>© 2026 綠序咖啡</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+      </div>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite">已加入購物車</div>
+    <script src="script.js"></script>
+  </body>
+</html>
